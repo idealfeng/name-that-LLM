@@ -1,0 +1,99 @@
+# ==========================================
+# Name That LLM (Kaggle) - .gitignore
+# ==========================================
+
+# --- Local tools & temporary files ---
+.tools/
+tmp/
+temp/
+*.tmp
+
+# --- Credentials & secrets (NEVER commit) ---
+kaggle.json
+.kaggle/
+.env
+.env.*
+*.key
+*.pem
+
+# --- Competition data, external datasets & audit bundles ---
+data/
+analysis-data/
+datasets/
+external-data/
+open-pool/
+
+# --- Generated outputs, submissions & experiment logs ---
+outputs/
+submissions/
+logs/
+runs/
+wandb/
+mlruns/
+*.log
+
+# --- Model weights, checkpoints & caches ---
+models/
+weights/
+checkpoints/
+adapters/
+.cache/
+huggingface/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+*.pkl
+*.pickle
+*.joblib
+
+# --- Large tabular / array / archive binaries ---
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+
+# --- Optional: uncomment to ignore downloaded third-party public notebooks ---
+# public-solutions/**/*.ipynb
+
+# --- Python & virtual environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

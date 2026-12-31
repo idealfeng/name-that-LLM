@@ -1,0 +1,12 @@
+{
+  "competition": "name-that-llm",
+  "submission_ref": 60748307,
+  "submitted_at_utc": "2026-12-31T02:29:45.373Z",
+  "notebook_version": 1,
+  "upstream_notebook": "dennis6886/name-that-llm-atlas-pair-decisions",
+  "upstream_version": 9,
+  "preview_seconds": 516.04,
+  "preview_rows": 3,
+  "preview_sha256": "8ec476c35b6824a1dbb7745ec4bc2308cd40d2d4d758e82ef4e69042159dbed3",
+  "status_at_submission": "PENDING"
+}

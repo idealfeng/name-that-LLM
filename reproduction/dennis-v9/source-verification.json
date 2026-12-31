@@ -1,0 +1,145 @@
+{
+  "upstream": "dennis6886/name-that-llm-atlas-pair-decisions",
+  "version": 9,
+  "source_sha256": "eb5f35b9990b9926a3a346c221b938159867b55c6df9be09e793e87dd69a6d5d",
+  "datasets": [
+    {
+      "ref": "teddybrown414/glm53-user-prefix-likelihood-ntl-train",
+      "version": 1,
+      "listed_bytes": 14173057,
+      "last_updated": "2026-11-23T07:40:24.703Z"
+    },
+    {
+      "ref": "chesteryuan/mistral-small-24b-base-2501-nf4",
+      "version": 1,
+      "listed_bytes": 12828488022,
+      "last_updated": "2026-12-23T04:14:39.037Z"
+    },
+    {
+      "ref": "lightningv08/ntl-olmo2-native24-final-inference-assets",
+      "version": 34,
+      "listed_bytes": 106701732841,
+      "last_updated": "2026-12-12T01:39:44.107Z"
+    },
+    {
+      "ref": "siddhantrajhans/name-that-llm-pipeline-code",
+      "version": 1,
+      "listed_bytes": 48822145,
+      "last_updated": "2026-12-12T07:38:55.967Z"
+    },
+    {
+      "ref": "siddhantrajhans/name-that-llm-pipeline-weights",
+      "version": 1,
+      "listed_bytes": 3835158872,
+      "last_updated": "2026-12-12T07:40:08.403Z"
+    },
+    {
+      "ref": "sanpier/ntl-classlm-gpt4",
+      "version": 1,
+      "listed_bytes": 132199627,
+      "last_updated": "2026-12-11T01:56:19.967Z"
+    },
+    {
+      "ref": "harshitakumari256/ntl-flash-pair-archive",
+      "version": 1,
+      "listed_bytes": 476936,
+      "last_updated": "2026-12-25T01:42:04.79Z"
+    },
+    {
+      "ref": "nuridudak/ntl-q14-lora-v4",
+      "version": 1,
+      "listed_bytes": 179686820,
+      "last_updated": "2026-10-26T07:09:30.13Z"
+    },
+    {
+      "ref": "lumibee/ntl-prefixb-full-115",
+      "version": 1,
+      "listed_bytes": 2737537,
+      "last_updated": "2026-11-24T00:22:17.033Z"
+    },
+    {
+      "ref": "emilianoneosephiroth/ntl-qwen3-14b-pair-adapters",
+      "version": 1,
+      "listed_bytes": 1799503459,
+      "last_updated": "2026-12-24T15:22:22.357Z"
+    },
+    {
+      "ref": "nishantdahal/ntl-handwriting-blend",
+      "version": 1,
+      "listed_bytes": 1281363560,
+      "last_updated": "2026-10-23T02:17:46.923Z"
+    },
+    {
+      "ref": "dhruvtibarewal/nlm-l24-adapters-v5",
+      "version": 1,
+      "listed_bytes": 2591835972,
+      "last_updated": "2026-10-25T04:45:56.1Z"
+    },
+    {
+      "ref": "stupidxie/ntl-v24-assets",
+      "version": 1,
+      "listed_bytes": 4250604486,
+      "last_updated": "2026-12-04T09:35:03.26Z"
+    },
+    {
+      "ref": "nischaydnk/ntl-27b-adapters-pub",
+      "version": 2,
+      "listed_bytes": 701332038,
+      "last_updated": "2026-11-09T18:06:33.7Z"
+    },
+    {
+      "ref": "nischaydnk/ntl-27b-nf4-shard1",
+      "version": 1,
+      "listed_bytes": 3967729345,
+      "last_updated": "2026-11-08T12:10:26.697Z"
+    },
+    {
+      "ref": "nischaydnk/ntl-27b-nf4-shard2",
+      "version": 1,
+      "listed_bytes": 3973498935,
+      "last_updated": "2026-11-08T12:12:21.81Z"
+    },
+    {
+      "ref": "nischaydnk/ntl-27b-nf4-shard3",
+      "version": 1,
+      "listed_bytes": 3992447327,
+      "last_updated": "2026-11-08T12:17:49.75Z"
+    },
+    {
+      "ref": "nischaydnk/ntl-27b-nf4-shard4",
+      "version": 1,
+      "listed_bytes": 3177373561,
+      "last_updated": "2026-11-08T12:23:07.177Z"
+    },
+    {
+      "ref": "harshitakumari256/ntl-atlas-bundle",
+      "version": 1,
+      "listed_bytes": 518827851,
+      "last_updated": "2026-10-24T03:01:35.047Z"
+    },
+    {
+      "ref": "jinghengwu/ntl-flash-iq3xxs-segs",
+      "version": 1,
+      "listed_bytes": 117614748000,
+      "last_updated": "2026-11-01T13:23:26.243Z"
+    },
+    {
+      "ref": "jinghengwu/ntl-glm53-iq3xxs-segs-a",
+      "version": 1,
+      "listed_bytes": 145071845248,
+      "last_updated": "2026-11-01T15:08:15.007Z"
+    },
+    {
+      "ref": "jinghengwu/ntl-glm53-iq3xxs-segs-b",
+      "version": 1,
+      "listed_bytes": 133012209216,
+      "last_updated": "2026-11-01T15:28:51.44Z"
+    },
+    {
+      "ref": "takasuh168/qwen38-27b-nf4-name-that-llm",
+      "version": 1,
+      "listed_bytes": 18109429072,
+      "last_updated": "2026-11-01T16:56:32.193Z"
+    }
+  ]
+}
